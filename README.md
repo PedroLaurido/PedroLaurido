@@ -12,10 +12,6 @@
 
 - 🏆 Passionate sports enthusiast — I frequently follow football, futsal, and cycling competitions, among others.
 
-- 📚 I aim to pursue a Master’s degree in the area of my current field, and possibly complement it with further studies in management or economics, combining technical expertise with strategic and business-oriented thinking.
-
-- 🎵 Music is a daily companion in my life. My playlists often include a mix of international pop and Portuguese hip hop, reflecting different moods and moments.
-
 ---
 
 ## 📊 Areas of Interest
