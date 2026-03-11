@@ -1,23 +1,20 @@
 # 👋 Hi, I'm 👨🏻‍💻[@PedroLaurido](https://github.com/PedroLaurido)
-
-- 👦🏻 My name's Pedro Pereira.
-
-- 🎓 Bachelor's degree in Computer Engineering, branch of Information Systems, from ISEC - Coimbra Institute of Engineering (Instituto Superior de Engenharia de Coimbra).
-
-- 💻 Mostly interested in **Data Analysis** and **AI**.
-
-- 🎯 Focused on constant personal and professional improvement.
-
-- ⚽️ Federated futsal/football player since 2011 (at least 😅) as sport is an essential part of my life. Sports have helped shape who I am, teaching me the value of teamwork, adaptability, and the discipline required to face challenges both on and off the field.
-
-- 🏆 Passionate sports enthusiast — I frequently follow football, futsal, and cycling competitions, among others.
+<details>
+  <summary>About Me</summary>
+  
+  - 👦🏻 My name's Pedro Pereira.
+  - 🎓 Bachelor's degree in Computer Engineering, branch of Information Systems, from ISEC - Coimbra Institute of Engineering (Instituto Superior de Engenharia de Coimbra).
+  - 💻 Mostly interested in **Data Science/Analysis** and **AI**.
+  - 🎯 Focused on constant personal and professional improvement.
+  - ⚽️ Federated futsal/football player since 2011 (at least 😅) as sport is an essential part of my life. Sports have helped shape who I am, teaching me the value of teamwork, adaptability, and the discipline required to face challenges both on and off the field. 
+  - 🏆 Passionate sports enthusiast — I frequently follow football, futsal, and cycling competitions, among others.
+</details>
 
 ---
 
 ## 📊 Areas of Interest
-- Data Analysis & Visualization
-- Machine Learning
-- API Development
+- Data Science/Analysis
+- AI
 
 ---
 
